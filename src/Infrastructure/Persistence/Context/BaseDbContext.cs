@@ -1,16 +1,16 @@
-using System.Data;
+﻿using System.Data;
 using Finbuckle.MultiTenant;
-using HRM.API.Application.Common.Events;
-using HRM.API.Application.Common.Interfaces;
-using HRM.API.Domain.Common.Contracts;
-using HRM.API.Infrastructure.Auditing;
-using HRM.API.Infrastructure.Identity;
+using MyApi.Application.Common.Events;
+using MyApi.Application.Common.Interfaces;
+using MyApi.Domain.Common.Contracts;
+using MyApi.Infrastructure.Auditing;
+using MyApi.Infrastructure.Identity;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.ChangeTracking;
 using Microsoft.Extensions.Options;
 
-namespace HRM.API.Infrastructure.Persistence.Context;
+namespace MyApi.Infrastructure.Persistence.Context;
 
 public abstract class BaseDbContext : MultiTenantIdentityDbContext<ApplicationUser, ApplicationRole, string, IdentityUserClaim<string>, IdentityUserRole<string>, IdentityUserLogin<string>, ApplicationRoleClaim, IdentityUserToken<string>>
 {

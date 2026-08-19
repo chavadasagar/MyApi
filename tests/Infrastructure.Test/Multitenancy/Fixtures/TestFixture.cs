@@ -1,5 +1,5 @@
-﻿using HRM.API.Application.Common.Persistence;
-using HRM.API.Infrastructure.Persistence.ConnectionString;
+﻿using MyApi.Application.Common.Persistence;
+using MyApi.Infrastructure.Persistence.ConnectionString;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Xunit.Microsoft.DependencyInjection.Abstracts;

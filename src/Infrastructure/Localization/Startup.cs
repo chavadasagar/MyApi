@@ -1,12 +1,12 @@
 ﻿using System.Globalization;
-using HRM.API.Infrastructure.Middleware;
+using MyApi.Infrastructure.Middleware;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.AspNetCore.Localization;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Localization;
 
-namespace HRM.API.Infrastructure.Localization;
+namespace MyApi.Infrastructure.Localization;
 
 internal static class Startup
 {

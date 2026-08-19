@@ -1,9 +1,9 @@
-﻿using HRM.API.Application.Common.Events;
-using HRM.API.Application.Common.Interfaces;
-using HRM.API.Shared.Notifications;
+﻿using MyApi.Application.Common.Events;
+using MyApi.Application.Common.Interfaces;
+using MyApi.Shared.Notifications;
 using MediatR;
 
-namespace HRM.API.Infrastructure.Notifications;
+namespace MyApi.Infrastructure.Notifications;
 
 // Sends all events that are also an INotificationMessage to all clients
 // Note: for this to work, the Event/NotificationMessage class needs to be in the

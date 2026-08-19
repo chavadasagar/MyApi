@@ -1,11 +1,11 @@
-using System.Security.Claims;
-using HRM.API.Application.Auditing;
-using HRM.API.Application.Common.Wrapper;
-using HRM.API.Application.Identity.Users;
-using HRM.API.Application.Identity.Users.Password;
+﻿using System.Security.Claims;
+using MyApi.Application.Auditing;
+using MyApi.Application.Common.Wrapper;
+using MyApi.Application.Identity.Users;
+using MyApi.Application.Identity.Users.Password;
 using Microsoft.Extensions.Localization;
 
-namespace HRM.API.Host.Controllers.Identity;
+namespace MyApi.Host.Controllers.Identity;
 
 public class PersonalController : VersionNeutralApiController
 {

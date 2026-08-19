@@ -1,9 +1,9 @@
-using HRM.API.Application.Auditing;
-using HRM.API.Infrastructure.Persistence.Context;
+﻿using MyApi.Application.Auditing;
+using MyApi.Infrastructure.Persistence.Context;
 using Mapster;
 using Microsoft.EntityFrameworkCore;
 
-namespace HRM.API.Infrastructure.Auditing;
+namespace MyApi.Infrastructure.Auditing;
 
 public class AuditService : IAuditService
 {

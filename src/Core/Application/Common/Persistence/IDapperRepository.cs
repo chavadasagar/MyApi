@@ -1,6 +1,6 @@
-using System.Data;
+﻿using System.Data;
 
-namespace HRM.API.Application.Common.Persistence;
+namespace MyApi.Application.Common.Persistence;
 
 public interface IDapperRepository : ITransientService
 {

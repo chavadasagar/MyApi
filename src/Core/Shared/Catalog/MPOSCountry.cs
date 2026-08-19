@@ -1,6 +1,6 @@
 ﻿using System.Collections.ObjectModel;
 
-namespace HRM.API.Shared.Catalog;
+namespace MyApi.Shared.Catalog;
 public static class MPOSCountry
 {
     public const string India = nameof(India);

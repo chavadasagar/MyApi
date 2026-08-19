@@ -1,7 +1,7 @@
-using Microsoft.AspNetCore.Builder;
+﻿using Microsoft.AspNetCore.Builder;
 using Microsoft.Extensions.Configuration;
 
-namespace HRM.API.Infrastructure.SecurityHeaders;
+namespace MyApi.Infrastructure.SecurityHeaders;
 
 internal static class Startup
 {

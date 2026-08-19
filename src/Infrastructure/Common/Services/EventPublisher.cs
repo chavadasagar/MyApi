@@ -1,9 +1,9 @@
-using HRM.API.Application.Common.Events;
-using HRM.API.Shared.Events;
+﻿using MyApi.Application.Common.Events;
+using MyApi.Shared.Events;
 using MediatR;
 using Microsoft.Extensions.Logging;
 
-namespace HRM.API.Infrastructure.Common.Services;
+namespace MyApi.Infrastructure.Common.Services;
 
 public class EventPublisher : IEventPublisher
 {

@@ -1,12 +1,12 @@
-using System.Data.SqlClient;
-using HRM.API.Application.Common.Persistence;
-using HRM.API.Infrastructure.Common;
+﻿using System.Data.SqlClient;
+using MyApi.Application.Common.Persistence;
+using MyApi.Infrastructure.Common;
 using Microsoft.Extensions.Options;
 using MySqlConnector;
 using Npgsql;
 using Oracle.ManagedDataAccess.Client;
 
-namespace HRM.API.Infrastructure.Persistence.ConnectionString;
+namespace MyApi.Infrastructure.Persistence.ConnectionString;
 
 public class ConnectionStringSecurer : IConnectionStringSecurer
 {

@@ -1,4 +1,4 @@
-﻿namespace HRM.API.Domain.Common;
+﻿namespace MyApi.Domain.Common;
 public static class GlobalConstant
 {
 

@@ -1,9 +1,9 @@
-using System.Text;
+﻿using System.Text;
 using Microsoft.AspNetCore.Http;
 using Serilog;
 using Serilog.Context;
 
-namespace HRM.API.Infrastructure.Middleware;
+namespace MyApi.Infrastructure.Middleware;
 
 public class RequestLoggingMiddleware : IMiddleware
 {

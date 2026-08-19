@@ -1,8 +1,8 @@
-﻿using HRM.API.Application.Common.Wrapper;
-using HRM.API.Application.Identity.Customers;
+﻿using MyApi.Application.Common.Wrapper;
+using MyApi.Application.Identity.Customers;
 using Microsoft.Extensions.Localization;
 
-namespace HRM.API.Host.Controllers.Identity;
+namespace MyApi.Host.Controllers.Identity;
 
 public class CustomersController : VersionedApiController
 {

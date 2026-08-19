@@ -1,4 +1,4 @@
-﻿namespace HRM.API.Infrastructure.Persistence.Configuration;
+﻿namespace MyApi.Infrastructure.Persistence.Configuration;
 
 internal static class SchemaNames
 {

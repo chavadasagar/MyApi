@@ -1,9 +1,9 @@
-﻿using HRM.API.Infrastructure.Common.Settings;
+﻿using MyApi.Infrastructure.Common.Settings;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 
-namespace HRM.API.Infrastructure.Cors;
+namespace MyApi.Infrastructure.Cors;
 
 internal static class Startup
 {

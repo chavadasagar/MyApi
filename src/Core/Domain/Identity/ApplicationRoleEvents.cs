@@ -1,4 +1,4 @@
-﻿namespace HRM.API.Domain.Identity;
+﻿namespace MyApi.Domain.Identity;
 
 public abstract class ApplicationRoleEvent : DomainEvent
 {

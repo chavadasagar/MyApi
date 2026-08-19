@@ -1,4 +1,4 @@
-namespace HRM.API.Infrastructure.Caching;
+﻿namespace MyApi.Infrastructure.Caching;
 
 public class CacheSettings
 {

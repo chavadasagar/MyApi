@@ -1,6 +1,6 @@
-using System.ComponentModel.DataAnnotations;
+﻿using System.ComponentModel.DataAnnotations;
 
-namespace HRM.API.Application.Identity.Users.Password;
+namespace MyApi.Application.Identity.Users.Password;
 
 public class ResetPasswordRequest
 {

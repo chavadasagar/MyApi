@@ -1,4 +1,4 @@
-namespace HRM.API.Application.Auditing;
+﻿namespace MyApi.Application.Auditing;
 
 public interface IAuditService : ITransientService
 {

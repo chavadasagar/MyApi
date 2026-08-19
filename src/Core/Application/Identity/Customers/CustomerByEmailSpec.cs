@@ -1,11 +1,11 @@
-﻿using HRM.API.Domain.Identity;
+﻿using MyApi.Domain.Identity;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace HRM.API.Application.Identity.Customers;
+namespace MyApi.Application.Identity.Customers;
 public class CustomerByEmailSpec : Specification<Customer>, ISingleResultSpecification
 {
     public CustomerByEmailSpec(string email)

@@ -1,9 +1,9 @@
-﻿using HRM.API.Application.Common.Events;
-using HRM.API.Application.Identity.Users;
-using HRM.API.Domain.Identity;
+﻿using MyApi.Application.Common.Events;
+using MyApi.Application.Identity.Users;
+using MyApi.Domain.Identity;
 using Microsoft.AspNetCore.Identity;
 
-namespace HRM.API.Infrastructure.Identity;
+namespace MyApi.Infrastructure.Identity;
 
 internal class InvalidateUserPermissionCacheHandler :
     IEventNotificationHandler<ApplicationUserUpdatedEvent>,

@@ -1,4 +1,4 @@
-namespace HRM.API.Infrastructure.OpenApi;
+﻿namespace MyApi.Infrastructure.OpenApi;
 
 public class SwaggerSettings
 {

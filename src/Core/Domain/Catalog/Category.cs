@@ -1,4 +1,4 @@
-﻿namespace HRM.API.Domain.Catalog;
+﻿namespace MyApi.Domain.Catalog;
 public class Category : AuditableEntity, IAggregateRoot
 {
     public string Name { get; private set; }

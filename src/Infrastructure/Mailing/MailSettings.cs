@@ -1,4 +1,4 @@
-namespace HRM.API.Infrastructure.Mailing;
+﻿namespace MyApi.Infrastructure.Mailing;
 
 public class MailSettings
 {

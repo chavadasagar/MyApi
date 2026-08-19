@@ -1,6 +1,6 @@
-using System.Net;
+﻿using System.Net;
 
-namespace HRM.API.Application.Common.Exceptions;
+namespace MyApi.Application.Common.Exceptions;
 
 public class NotFoundException : CustomException
 {

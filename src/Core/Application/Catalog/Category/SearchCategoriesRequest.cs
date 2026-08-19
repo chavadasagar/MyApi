@@ -1,5 +1,5 @@
 ﻿
-using HRM.API.Application.Catalog;
+using MyApi.Application.Catalog;
 
 public class SearchCategoriesRequest : PaginationFilter, IRequest<PaginationResponse<CategoryDto>>
 {

@@ -1,4 +1,4 @@
-﻿namespace HRM.API.Shared.Authorization;
+﻿namespace MyApi.Shared.Authorization;
 
 public static class FSHClaims
 {

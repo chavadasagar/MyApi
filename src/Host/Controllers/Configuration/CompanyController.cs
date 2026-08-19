@@ -1,10 +1,10 @@
-﻿using HRM.API.Application.Common.Wrapper;
-using HRM.API.Application.Configuration;
-using HRM.API.Application.Multitenancy;
-using HRM.API.Infrastructure.Multitenancy;
+﻿using MyApi.Application.Common.Wrapper;
+using MyApi.Application.Configuration;
+using MyApi.Application.Multitenancy;
+using MyApi.Infrastructure.Multitenancy;
 using Microsoft.Extensions.Localization;
 
-namespace HRM.API.Host.Controllers.Company;
+namespace MyApi.Host.Controllers.Company;
 
 public class CompanyController : VersionNeutralApiController
 {

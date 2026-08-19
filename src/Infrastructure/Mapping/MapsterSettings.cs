@@ -1,4 +1,4 @@
-﻿namespace HRM.API.Infrastructure.Mapping;
+﻿namespace MyApi.Infrastructure.Mapping;
 
 public class MapsterSettings
 {

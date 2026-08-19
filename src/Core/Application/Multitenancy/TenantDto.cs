@@ -1,4 +1,4 @@
-namespace HRM.API.Application.Multitenancy;
+﻿namespace MyApi.Application.Multitenancy;
 
 public class TenantDto
 {

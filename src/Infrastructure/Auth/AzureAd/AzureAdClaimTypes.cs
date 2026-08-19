@@ -1,4 +1,4 @@
-﻿namespace HRM.API.Infrastructure.Auth.AzureAd;
+﻿namespace MyApi.Infrastructure.Auth.AzureAd;
 
 internal static class AzureADClaimTypes
 {

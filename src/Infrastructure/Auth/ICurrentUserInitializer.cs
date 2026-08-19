@@ -1,6 +1,6 @@
 ﻿using System.Security.Claims;
 
-namespace HRM.API.Infrastructure.Auth;
+namespace MyApi.Infrastructure.Auth;
 
 public interface ICurrentUserInitializer
 {

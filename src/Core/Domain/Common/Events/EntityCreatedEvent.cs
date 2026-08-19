@@ -1,4 +1,4 @@
-namespace HRM.API.Domain.Common.Events;
+﻿namespace MyApi.Domain.Common.Events;
 
 public static class EntityCreatedEvent
 {

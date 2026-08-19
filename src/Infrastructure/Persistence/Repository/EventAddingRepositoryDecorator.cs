@@ -1,9 +1,9 @@
 ﻿using Ardalis.Specification;
-using HRM.API.Application.Common.Persistence;
-using HRM.API.Domain.Common.Contracts;
-using HRM.API.Domain.Common.Events;
+using MyApi.Application.Common.Persistence;
+using MyApi.Domain.Common.Contracts;
+using MyApi.Domain.Common.Events;
 
-namespace HRM.API.Infrastructure.Persistence.Repository;
+namespace MyApi.Infrastructure.Persistence.Repository;
 
 /// <summary>
 /// The repository that implements IRepositoryWithEvents.

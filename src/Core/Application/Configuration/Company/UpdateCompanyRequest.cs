@@ -1,7 +1,7 @@
-﻿using HRM.API.Application.Multitenancy;
-using HRM.API.Domain.Configuration;
+﻿using MyApi.Application.Multitenancy;
+using MyApi.Domain.Configuration;
 
-namespace HRM.API.Application.Configuration;
+namespace MyApi.Application.Configuration;
 public class UpdateCompanyRequest : IRequest<string>
 {
     public Guid Id { get; set; }

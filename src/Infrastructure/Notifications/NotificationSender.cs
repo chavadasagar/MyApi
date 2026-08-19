@@ -1,10 +1,10 @@
 ﻿using Finbuckle.MultiTenant;
-using HRM.API.Application.Common.Interfaces;
-using HRM.API.Shared.Notifications;
+using MyApi.Application.Common.Interfaces;
+using MyApi.Shared.Notifications;
 using Microsoft.AspNetCore.SignalR;
-using static HRM.API.Shared.Notifications.NotificationConstants;
+using static MyApi.Shared.Notifications.NotificationConstants;
 
-namespace HRM.API.Infrastructure.Notifications;
+namespace MyApi.Infrastructure.Notifications;
 
 public class NotificationSender : INotificationSender
 {

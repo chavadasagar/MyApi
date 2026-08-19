@@ -1,9 +1,9 @@
-using Finbuckle.MultiTenant;
-using HRM.API.Infrastructure.Persistence.Context;
+﻿using Finbuckle.MultiTenant;
+using MyApi.Infrastructure.Persistence.Context;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Logging;
 
-namespace HRM.API.Infrastructure.Persistence.Initialization;
+namespace MyApi.Infrastructure.Persistence.Initialization;
 
 internal class ApplicationDbInitializer
 {

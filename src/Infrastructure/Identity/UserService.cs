@@ -1,22 +1,22 @@
-using Ardalis.Specification;
+﻿using Ardalis.Specification;
 using Ardalis.Specification.EntityFrameworkCore;
 using Finbuckle.MultiTenant;
 using Mapster;
-using HRM.API.Application.Common.Caching;
-using HRM.API.Application.Common.Events;
-using HRM.API.Application.Common.Exceptions;
-using HRM.API.Application.Common.FileStorage;
-using HRM.API.Application.Common.Interfaces;
-using HRM.API.Application.Common.Mailing;
-using HRM.API.Application.Common.Models;
-using HRM.API.Application.Common.Specification;
-using HRM.API.Application.Configuration;
-using HRM.API.Application.Identity.Users;
-using HRM.API.Domain.Identity;
-using HRM.API.Infrastructure.Auth;
-using HRM.API.Infrastructure.Mailing;
-using HRM.API.Infrastructure.Persistence.Context;
-using HRM.API.Shared.Authorization;
+using MyApi.Application.Common.Caching;
+using MyApi.Application.Common.Events;
+using MyApi.Application.Common.Exceptions;
+using MyApi.Application.Common.FileStorage;
+using MyApi.Application.Common.Interfaces;
+using MyApi.Application.Common.Mailing;
+using MyApi.Application.Common.Models;
+using MyApi.Application.Common.Specification;
+using MyApi.Application.Configuration;
+using MyApi.Application.Identity.Users;
+using MyApi.Domain.Identity;
+using MyApi.Infrastructure.Auth;
+using MyApi.Infrastructure.Mailing;
+using MyApi.Infrastructure.Persistence.Context;
+using MyApi.Shared.Authorization;
 using Microsoft.AspNetCore.DataProtection;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
@@ -24,7 +24,7 @@ using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.Localization;
 using Microsoft.Extensions.Options;
 
-namespace HRM.API.Infrastructure.Identity;
+namespace MyApi.Infrastructure.Identity;
 
 internal partial class UserService : IUserService
 {

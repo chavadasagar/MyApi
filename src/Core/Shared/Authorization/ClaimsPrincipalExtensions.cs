@@ -1,4 +1,4 @@
-using HRM.API.Shared.Authorization;
+﻿using MyApi.Shared.Authorization;
 
 namespace System.Security.Claims;
 

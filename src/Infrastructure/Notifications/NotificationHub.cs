@@ -1,11 +1,11 @@
 ﻿using Finbuckle.MultiTenant;
-using HRM.API.Application.Common.Exceptions;
-using HRM.API.Application.Common.Interfaces;
+using MyApi.Application.Common.Exceptions;
+using MyApi.Application.Common.Interfaces;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.SignalR;
 using Microsoft.Extensions.Logging;
 
-namespace HRM.API.Infrastructure.Notifications;
+namespace MyApi.Infrastructure.Notifications;
 
 [Authorize]
 public class NotificationHub : Hub, ITransientService

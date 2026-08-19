@@ -1,10 +1,10 @@
-using System.Runtime.InteropServices;
+﻿using System.Runtime.InteropServices;
 using System.Text.RegularExpressions;
-using HRM.API.Application.Common.FileStorage;
-using HRM.API.Domain.Common;
-using HRM.API.Infrastructure.Common.Extensions;
+using MyApi.Application.Common.FileStorage;
+using MyApi.Domain.Common;
+using MyApi.Infrastructure.Common.Extensions;
 
-namespace HRM.API.Infrastructure.FileStorage;
+namespace MyApi.Infrastructure.FileStorage;
 
 public class LocalFileStorageService : IFileStorageService
 {

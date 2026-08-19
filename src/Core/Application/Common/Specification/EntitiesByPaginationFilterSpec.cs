@@ -1,4 +1,4 @@
-﻿namespace HRM.API.Application.Common.Specification;
+﻿namespace MyApi.Application.Common.Specification;
 
 public class EntitiesByPaginationFilterSpec<T, TResult> : EntitiesByBaseFilterSpec<T, TResult>
 {

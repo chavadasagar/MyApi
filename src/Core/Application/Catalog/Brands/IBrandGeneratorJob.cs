@@ -1,6 +1,6 @@
 ﻿using System.ComponentModel;
 
-namespace HRM.API.Application.Catalog.Brands;
+namespace MyApi.Application.Catalog.Brands;
 
 public interface IBrandGeneratorJob : IScopedService
 {

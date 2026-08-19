@@ -1,4 +1,4 @@
-namespace HRM.API.Infrastructure.Auditing;
+﻿namespace MyApi.Infrastructure.Auditing;
 
 public enum TrailType : byte
 {

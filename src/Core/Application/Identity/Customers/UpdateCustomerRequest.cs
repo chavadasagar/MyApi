@@ -1,6 +1,6 @@
-using HRM.API.Domain.Identity;
+﻿using MyApi.Domain.Identity;
 
-namespace HRM.API.Application.Identity.Customers;
+namespace MyApi.Application.Identity.Customers;
 
 public class UpdateCustomerRequest : IRequest<Guid>
 {

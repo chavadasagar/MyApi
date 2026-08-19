@@ -1,7 +1,7 @@
-using HRM.API.Domain.Common.Contracts;
+﻿using MyApi.Domain.Common.Contracts;
 using Microsoft.AspNetCore.Identity;
 
-namespace HRM.API.Infrastructure.Identity;
+namespace MyApi.Infrastructure.Identity;
 
 public class ApplicationUser : IdentityUser, ISoftDelete
 {

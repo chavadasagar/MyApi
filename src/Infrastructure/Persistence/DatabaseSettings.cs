@@ -1,4 +1,4 @@
-namespace HRM.API.Infrastructure.Persistence;
+﻿namespace MyApi.Infrastructure.Persistence;
 
 public class DatabaseSettings
 {

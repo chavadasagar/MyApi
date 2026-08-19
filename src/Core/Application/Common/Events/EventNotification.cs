@@ -1,6 +1,6 @@
-using HRM.API.Shared.Events;
+﻿using MyApi.Shared.Events;
 
-namespace HRM.API.Application.Common.Events;
+namespace MyApi.Application.Common.Events;
 
 public class EventNotification<TEvent> : INotification
     where TEvent : IEvent

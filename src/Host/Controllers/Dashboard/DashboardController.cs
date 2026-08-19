@@ -1,6 +1,6 @@
-using HRM.API.Application.Dashboard;
+﻿using MyApi.Application.Dashboard;
 
-namespace HRM.API.Host.Controllers.Dashboard;
+namespace MyApi.Host.Controllers.Dashboard;
 
 public class DashboardController : VersionedApiController
 {

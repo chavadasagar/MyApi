@@ -1,12 +1,12 @@
-using System.Data;
+﻿using System.Data;
 using Dapper;
 using Finbuckle.MultiTenant.EntityFrameworkCore;
-using HRM.API.Application.Common.Exceptions;
-using HRM.API.Application.Common.Persistence;
-using HRM.API.Domain.Common.Contracts;
-using HRM.API.Infrastructure.Persistence.Context;
+using MyApi.Application.Common.Exceptions;
+using MyApi.Application.Common.Persistence;
+using MyApi.Domain.Common.Contracts;
+using MyApi.Infrastructure.Persistence.Context;
 
-namespace HRM.API.Infrastructure.Persistence.Repository;
+namespace MyApi.Infrastructure.Persistence.Repository;
 
 public class DapperRepository : IDapperRepository
 {

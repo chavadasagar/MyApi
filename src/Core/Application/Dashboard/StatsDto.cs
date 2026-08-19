@@ -1,4 +1,4 @@
-namespace HRM.API.Application.Dashboard;
+﻿namespace MyApi.Application.Dashboard;
 
 public class StatsDto
 {

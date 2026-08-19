@@ -1,4 +1,4 @@
-﻿namespace HRM.API.Application.Common.Persistence;
+﻿namespace MyApi.Application.Common.Persistence;
 
 public interface IConnectionStringValidator
 {

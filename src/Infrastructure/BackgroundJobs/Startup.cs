@@ -1,4 +1,4 @@
-using Hangfire;
+﻿using Hangfire;
 using Hangfire.Console;
 using Hangfire.Console.Extensions;
 using Hangfire.MySql;
@@ -6,13 +6,13 @@ using Hangfire.PostgreSql;
 using Hangfire.SQLite;
 using Hangfire.SqlServer;
 using HangfireBasicAuthenticationFilter;
-using HRM.API.Infrastructure.Common;
+using MyApi.Infrastructure.Common;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Serilog;
 
-namespace HRM.API.Infrastructure.BackgroundJobs;
+namespace MyApi.Infrastructure.BackgroundJobs;
 
 internal static class Startup
 {

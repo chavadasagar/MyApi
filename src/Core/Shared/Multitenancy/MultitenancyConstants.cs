@@ -1,4 +1,4 @@
-namespace HRM.API.Shared.Multitenancy;
+﻿namespace MyApi.Shared.Multitenancy;
 
 public class MultitenancyConstants
 {

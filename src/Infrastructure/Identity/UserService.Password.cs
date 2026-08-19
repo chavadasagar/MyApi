@@ -1,10 +1,10 @@
-﻿using HRM.API.Application.Common.Exceptions;
-using HRM.API.Application.Common.Mailing;
-using HRM.API.Application.Identity;
-using HRM.API.Application.Identity.Users.Password;
+﻿using MyApi.Application.Common.Exceptions;
+using MyApi.Application.Common.Mailing;
+using MyApi.Application.Identity;
+using MyApi.Application.Identity.Users.Password;
 using Microsoft.AspNetCore.WebUtilities;
 
-namespace HRM.API.Infrastructure.Identity;
+namespace MyApi.Infrastructure.Identity;
 
 internal partial class UserService
 {

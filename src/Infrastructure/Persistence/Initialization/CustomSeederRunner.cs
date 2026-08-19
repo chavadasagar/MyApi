@@ -1,6 +1,6 @@
 ﻿using Microsoft.Extensions.DependencyInjection;
 
-namespace HRM.API.Infrastructure.Persistence.Initialization;
+namespace MyApi.Infrastructure.Persistence.Initialization;
 
 internal class CustomSeederRunner
 {

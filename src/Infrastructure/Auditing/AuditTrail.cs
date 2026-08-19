@@ -1,7 +1,7 @@
-using HRM.API.Application.Common.Interfaces;
+﻿using MyApi.Application.Common.Interfaces;
 using Microsoft.EntityFrameworkCore.ChangeTracking;
 
-namespace HRM.API.Infrastructure.Auditing;
+namespace MyApi.Infrastructure.Auditing;
 
 public class AuditTrail
 {

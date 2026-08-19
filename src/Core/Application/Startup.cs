@@ -1,7 +1,7 @@
-using System.Reflection;
+﻿using System.Reflection;
 using Microsoft.Extensions.DependencyInjection;
 
-namespace HRM.API.Application;
+namespace MyApi.Application;
 
 public static class Startup
 {

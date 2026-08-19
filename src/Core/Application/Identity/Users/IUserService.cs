@@ -1,7 +1,7 @@
-using System.Security.Claims;
-using HRM.API.Application.Identity.Users.Password;
+﻿using System.Security.Claims;
+using MyApi.Application.Identity.Users.Password;
 
-namespace HRM.API.Application.Identity.Users;
+namespace MyApi.Application.Identity.Users;
 
 public interface IUserService : ITransientService
 {

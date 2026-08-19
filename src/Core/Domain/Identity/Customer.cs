@@ -1,6 +1,6 @@
-﻿using HRM.API.Domain.Catalog;
+﻿using MyApi.Domain.Catalog;
 
-namespace HRM.API.Domain.Identity;
+namespace MyApi.Domain.Identity;
 public class Customer : AuditableEntity, IAggregateRoot
 {
     public string Name { get; private set; }

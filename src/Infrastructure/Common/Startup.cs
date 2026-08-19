@@ -1,7 +1,7 @@
-﻿using HRM.API.Application.Common.Interfaces;
+﻿using MyApi.Application.Common.Interfaces;
 using Microsoft.Extensions.DependencyInjection;
 
-namespace HRM.API.Infrastructure.Common;
+namespace MyApi.Infrastructure.Common;
 
 internal static class Startup
 {

@@ -1,10 +1,10 @@
-using System.Text;
-using HRM.API.Application.Common.Caching;
-using HRM.API.Application.Common.Interfaces;
+﻿using System.Text;
+using MyApi.Application.Common.Caching;
+using MyApi.Application.Common.Interfaces;
 using Microsoft.Extensions.Caching.Distributed;
 using Microsoft.Extensions.Logging;
 
-namespace HRM.API.Infrastructure.Caching;
+namespace MyApi.Infrastructure.Caching;
 
 #pragma warning disable CA2254
 public class DistributedCacheService : ICacheService

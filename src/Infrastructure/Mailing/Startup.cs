@@ -1,7 +1,7 @@
 ﻿using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 
-namespace HRM.API.Infrastructure.Mailing;
+namespace MyApi.Infrastructure.Mailing;
 
 internal static class Startup
 {

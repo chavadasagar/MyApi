@@ -1,7 +1,7 @@
-using System.Security.Claims;
-using HRM.API.Application.Common.Interfaces;
+﻿using System.Security.Claims;
+using MyApi.Application.Common.Interfaces;
 
-namespace HRM.API.Infrastructure.Auth;
+namespace MyApi.Infrastructure.Auth;
 
 public class CurrentUser : ICurrentUser, ICurrentUserInitializer
 {

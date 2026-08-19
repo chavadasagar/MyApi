@@ -1,4 +1,4 @@
-namespace HRM.API.Infrastructure.Auth;
+﻿namespace MyApi.Infrastructure.Auth;
 
 public class SecuritySettings
 {

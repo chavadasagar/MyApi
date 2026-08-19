@@ -1,6 +1,6 @@
 ﻿using Microsoft.AspNetCore.Http;
 
-namespace HRM.API.Infrastructure.Auth;
+namespace MyApi.Infrastructure.Auth;
 
 public class CurrentUserMiddleware : IMiddleware
 {

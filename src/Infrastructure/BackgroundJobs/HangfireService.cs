@@ -1,8 +1,8 @@
-using System.Linq.Expressions;
-using HRM.API.Application.Common.Interfaces;
+﻿using System.Linq.Expressions;
+using MyApi.Application.Common.Interfaces;
 using Hangfire;
 
-namespace HRM.API.Infrastructure.BackgroundJobs;
+namespace MyApi.Infrastructure.BackgroundJobs;
 
 public class HangfireService : IJobService
 {

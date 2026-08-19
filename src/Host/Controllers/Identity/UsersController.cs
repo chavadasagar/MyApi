@@ -1,10 +1,10 @@
-using HRM.API.Application.Common.Wrapper;
-using HRM.API.Application.Identity.Users;
-using HRM.API.Application.Identity.Users.Password;
+﻿using MyApi.Application.Common.Wrapper;
+using MyApi.Application.Identity.Users;
+using MyApi.Application.Identity.Users.Password;
 using Microsoft.Extensions.Localization;
 using System.Security.Claims;
 
-namespace HRM.API.Host.Controllers.Identity;
+namespace MyApi.Host.Controllers.Identity;
 
 public class UsersController : VersionNeutralApiController
 {

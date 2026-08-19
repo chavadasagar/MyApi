@@ -1,14 +1,14 @@
-using Finbuckle.MultiTenant;
-using HRM.API.Application.Common.Events;
-using HRM.API.Application.Common.Interfaces;
-using HRM.API.Domain.Catalog;
-using HRM.API.Domain.Configuration;
-using HRM.API.Domain.Identity;
-using HRM.API.Infrastructure.Persistence.Configuration;
+﻿using Finbuckle.MultiTenant;
+using MyApi.Application.Common.Events;
+using MyApi.Application.Common.Interfaces;
+using MyApi.Domain.Catalog;
+using MyApi.Domain.Configuration;
+using MyApi.Domain.Identity;
+using MyApi.Infrastructure.Persistence.Configuration;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Options;
 
-namespace HRM.API.Infrastructure.Persistence.Context;
+namespace MyApi.Infrastructure.Persistence.Context;
 
 public class ApplicationDbContext : BaseDbContext
 {

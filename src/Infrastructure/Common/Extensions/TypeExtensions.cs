@@ -1,6 +1,6 @@
-using System.Reflection;
+﻿using System.Reflection;
 
-namespace HRM.API.Infrastructure.Common.Extensions;
+namespace MyApi.Infrastructure.Common.Extensions;
 
 public static class TypeExtensions
 {

@@ -1,6 +1,6 @@
-﻿using HRM.API.Application.Catalog;
+﻿using MyApi.Application.Catalog;
 
-namespace HRM.API.Domain.Catalog;
+namespace MyApi.Domain.Catalog;
 
 public class UpdateCategoryRequest : IRequest<Guid>
 {

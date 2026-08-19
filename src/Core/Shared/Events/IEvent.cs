@@ -1,4 +1,4 @@
-﻿namespace HRM.API.Shared.Events;
+﻿namespace MyApi.Shared.Events;
 
 public interface IEvent
 {

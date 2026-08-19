@@ -1,6 +1,6 @@
-using HRM.API.Application.Identity.Tokens;
+﻿using MyApi.Application.Identity.Tokens;
 
-namespace HRM.API.Host.Controllers.Identity;
+namespace MyApi.Host.Controllers.Identity;
 
 public sealed class TokensController : VersionNeutralApiController
 {

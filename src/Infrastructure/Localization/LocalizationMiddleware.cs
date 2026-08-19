@@ -1,7 +1,7 @@
-using System.Globalization;
+﻿using System.Globalization;
 using Microsoft.AspNetCore.Http;
 
-namespace HRM.API.Infrastructure.Localization;
+namespace MyApi.Infrastructure.Localization;
 
 public class LocalizationMiddleware : IMiddleware
 {

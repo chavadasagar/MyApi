@@ -1,7 +1,7 @@
-﻿using HRM.API.Application.Catalog;
-using HRM.API.Application.Common.Wrapper;
-using HRM.API.Domain.Catalog;
-using HRM.API.Host.Controllers;
+﻿using MyApi.Application.Catalog;
+using MyApi.Application.Common.Wrapper;
+using MyApi.Domain.Catalog;
+using MyApi.Host.Controllers;
 using Microsoft.Extensions.Localization;
 
 namespace FSH.WebApi.Host.Controllers.Catalog;

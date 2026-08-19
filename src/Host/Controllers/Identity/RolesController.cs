@@ -1,7 +1,7 @@
-using HRM.API.Application.Common.Wrapper;
-using HRM.API.Application.Identity.Roles;
+﻿using MyApi.Application.Common.Wrapper;
+using MyApi.Application.Identity.Roles;
 
-namespace HRM.API.Host.Controllers.Identity;
+namespace MyApi.Host.Controllers.Identity;
 
 public class RolesController : VersionNeutralApiController
 {

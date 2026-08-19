@@ -1,6 +1,6 @@
-﻿using HRM.API.Domain.Catalog;
+﻿using MyApi.Domain.Catalog;
 
-namespace HRM.API.Domain.Configuration;
+namespace MyApi.Domain.Configuration;
 public class Company : AuditableEntity, IAggregateRoot
 {
     public string Name { get; private set; }

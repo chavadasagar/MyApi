@@ -1,6 +1,6 @@
-﻿using HRM.API.Domain.Configuration;
+﻿using MyApi.Domain.Configuration;
 
-namespace HRM.API.Application.Configuration;
+namespace MyApi.Application.Configuration;
 
 public class GetCompanyRequest : IRequest<CompanyDto>
 {

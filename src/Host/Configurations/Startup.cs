@@ -1,4 +1,4 @@
-namespace HRM.API.Host.Configurations;
+﻿namespace MyApi.Host.Configurations;
 
 internal static class Startup
 {

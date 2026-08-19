@@ -1,12 +1,12 @@
-﻿using HRM.API.Application.Common.Persistence;
-using HRM.API.Infrastructure.Common;
+﻿using MyApi.Application.Common.Persistence;
+using MyApi.Infrastructure.Common;
 using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Options;
 using MySqlConnector;
 using Npgsql;
 using System.Data.SqlClient;
 
-namespace HRM.API.Infrastructure.Persistence.ConnectionString;
+namespace MyApi.Infrastructure.Persistence.ConnectionString;
 
 internal class ConnectionStringValidator : IConnectionStringValidator
 {

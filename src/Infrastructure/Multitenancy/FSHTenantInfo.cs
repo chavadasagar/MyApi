@@ -1,7 +1,7 @@
 ﻿using Finbuckle.MultiTenant;
-using HRM.API.Shared.Multitenancy;
+using MyApi.Shared.Multitenancy;
 
-namespace HRM.API.Infrastructure.Multitenancy;
+namespace MyApi.Infrastructure.Multitenancy;
 
 public class FSHTenantInfo : ITenantInfo
 {

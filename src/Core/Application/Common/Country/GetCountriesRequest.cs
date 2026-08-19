@@ -1,4 +1,4 @@
-﻿namespace HRM.API.Application.Common;
+﻿namespace MyApi.Application.Common;
 public class GetCountriesRequest : IRequest<List<CountryDto>>
 {
 }

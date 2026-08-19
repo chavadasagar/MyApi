@@ -1,6 +1,6 @@
-using HRM.API.Application.Common.Wrapper;
+﻿using MyApi.Application.Common.Wrapper;
 
-namespace HRM.API.Application.Identity.Roles;
+namespace MyApi.Application.Identity.Roles;
 
 public interface IRoleService : ITransientService
 {

@@ -1,8 +1,8 @@
-﻿using HRM.API.Application.Catalog.Brands;
-using HRM.API.Application.Common.Wrapper;
+﻿using MyApi.Application.Catalog.Brands;
+using MyApi.Application.Common.Wrapper;
 using Microsoft.Extensions.Localization;
 
-namespace HRM.API.Host.Controllers.Catalog;
+namespace MyApi.Host.Controllers.Catalog;
 
 public class BrandsController : VersionedApiController
 {

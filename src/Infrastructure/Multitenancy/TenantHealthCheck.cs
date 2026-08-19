@@ -1,6 +1,6 @@
-using Microsoft.Extensions.Diagnostics.HealthChecks;
+﻿using Microsoft.Extensions.Diagnostics.HealthChecks;
 
-namespace HRM.API.Infrastructure.Multitenancy;
+namespace MyApi.Infrastructure.Multitenancy;
 
 public class TenantHealthCheck : IHealthCheck
 {

@@ -1,6 +1,6 @@
-using HRM.API.Application.Multitenancy;
+﻿using MyApi.Application.Multitenancy;
 
-namespace HRM.API.Host.Controllers.Multitenancy;
+namespace MyApi.Host.Controllers.Multitenancy;
 
 
 public class TenantsController : VersionNeutralApiController

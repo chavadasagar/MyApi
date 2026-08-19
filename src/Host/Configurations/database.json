@@ -1,6 +1,6 @@
 {
   "DatabaseSettings": {
-    "DBProvider": "sqlite",
-    "ConnectionString": "Data Source=D:\\hrm.db;Cache=Shared"
+    "DBProvider": "postgresql",
+    "ConnectionString": ""
   }
 }

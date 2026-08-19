@@ -1,6 +1,6 @@
 ﻿using System.Collections.ObjectModel;
 
-namespace HRM.API.Shared;
+namespace MyApi.Shared;
 
 public static class FSHResource
 {

@@ -1,8 +1,8 @@
-using System.Linq.Expressions;
+﻿using System.Linq.Expressions;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Query;
 
-namespace HRM.API.Infrastructure.Persistence.Context;
+namespace MyApi.Infrastructure.Persistence.Context;
 
 internal static class ModelBuilderExtensions
 {

@@ -1,4 +1,4 @@
-namespace HRM.API.Infrastructure.BackgroundJobs;
+﻿namespace MyApi.Infrastructure.BackgroundJobs;
 
 public class HangfireStorageSettings
 {

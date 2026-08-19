@@ -1,11 +1,11 @@
-using System.Text;
-using HRM.API.Application.Identity;
-using HRM.API.Infrastructure.Common;
-using HRM.API.Shared.Multitenancy;
+﻿using System.Text;
+using MyApi.Application.Identity;
+using MyApi.Infrastructure.Common;
+using MyApi.Shared.Multitenancy;
 using Microsoft.AspNetCore.WebUtilities;
 using Microsoft.EntityFrameworkCore;
 
-namespace HRM.API.Infrastructure.Identity;
+namespace MyApi.Infrastructure.Identity;
 
 internal partial class UserService
 {

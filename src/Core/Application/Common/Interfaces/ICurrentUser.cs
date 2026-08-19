@@ -1,6 +1,6 @@
-using System.Security.Claims;
+﻿using System.Security.Claims;
 
-namespace HRM.API.Application.Common.Interfaces;
+namespace MyApi.Application.Common.Interfaces;
 
 public interface ICurrentUser
 {

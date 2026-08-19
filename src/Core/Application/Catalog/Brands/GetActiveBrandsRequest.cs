@@ -1,4 +1,4 @@
-﻿namespace HRM.API.Application.Catalog;
+﻿namespace MyApi.Application.Catalog;
 public class GetActiveBrandsRequest : IRequest<List<BrandDropdownDto>>
 {
 }

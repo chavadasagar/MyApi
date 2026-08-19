@@ -1,4 +1,4 @@
-namespace HRM.API.Infrastructure.Common.Settings;
+﻿namespace MyApi.Infrastructure.Common.Settings;
 
 public class CorsSettings
 {

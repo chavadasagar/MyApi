@@ -1,4 +1,4 @@
-namespace HRM.API.Application.Common.Models;
+﻿namespace MyApi.Application.Common.Models;
 
 public class PaginationFilter : BaseFilter
 {

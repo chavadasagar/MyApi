@@ -1,4 +1,4 @@
-namespace HRM.API.Application.Identity.Users;
+﻿namespace MyApi.Application.Identity.Users;
 
 public class CreateUserRequestValidator : CustomValidator<CreateUserRequest>
 {

@@ -1,11 +1,11 @@
-﻿using HRM.API.Application.Common.Exceptions;
-using HRM.API.Application.Identity.Users;
-using HRM.API.Domain.Identity;
-using HRM.API.Shared.Authorization;
-using HRM.API.Shared.Multitenancy;
+﻿using MyApi.Application.Common.Exceptions;
+using MyApi.Application.Identity.Users;
+using MyApi.Domain.Identity;
+using MyApi.Shared.Authorization;
+using MyApi.Shared.Multitenancy;
 using Microsoft.EntityFrameworkCore;
 
-namespace HRM.API.Infrastructure.Identity;
+namespace MyApi.Infrastructure.Identity;
 
 internal partial class UserService
 {

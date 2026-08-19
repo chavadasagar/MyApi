@@ -1,21 +1,21 @@
-using System.IdentityModel.Tokens.Jwt;
+﻿using System.IdentityModel.Tokens.Jwt;
 using System.Security.Claims;
 using System.Security.Cryptography;
 using System.Text;
-using HRM.API.Application.Common.Exceptions;
-using HRM.API.Application.Identity.Tokens;
-using HRM.API.Infrastructure.Auth;
-using HRM.API.Infrastructure.Auth.Jwt;
-using HRM.API.Infrastructure.Mailing;
-using HRM.API.Infrastructure.Multitenancy;
-using HRM.API.Shared.Authorization;
-using HRM.API.Shared.Multitenancy;
+using MyApi.Application.Common.Exceptions;
+using MyApi.Application.Identity.Tokens;
+using MyApi.Infrastructure.Auth;
+using MyApi.Infrastructure.Auth.Jwt;
+using MyApi.Infrastructure.Mailing;
+using MyApi.Infrastructure.Multitenancy;
+using MyApi.Shared.Authorization;
+using MyApi.Shared.Multitenancy;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.Extensions.Localization;
 using Microsoft.Extensions.Options;
 using Microsoft.IdentityModel.Tokens;
 
-namespace HRM.API.Infrastructure.Identity;
+namespace MyApi.Infrastructure.Identity;
 
 internal class TokenService : ITokenService
 {

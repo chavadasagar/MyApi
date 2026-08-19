@@ -1,9 +1,9 @@
-using HRM.API.Application.Common.Interfaces;
+﻿using MyApi.Application.Common.Interfaces;
 using Newtonsoft.Json;
 using Newtonsoft.Json.Converters;
 using Newtonsoft.Json.Serialization;
 
-namespace HRM.API.Infrastructure.Common.Services;
+namespace MyApi.Infrastructure.Common.Services;
 
 public class NewtonSoftService : ISerializerService
 {

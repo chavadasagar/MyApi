@@ -1,6 +1,6 @@
-using System.Collections.ObjectModel;
+﻿using System.Collections.ObjectModel;
 
-namespace HRM.API.Shared.Authorization;
+namespace MyApi.Shared.Authorization;
 
 public static class FSHRoles
 {

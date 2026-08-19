@@ -1,8 +1,8 @@
-﻿using HRM.API.Application.Common.Wrapper;
-using HRM.API.Application.Configuration;
+﻿using MyApi.Application.Common.Wrapper;
+using MyApi.Application.Configuration;
 using Microsoft.Extensions.Localization;
 
-namespace HRM.API.Host.Controllers.Configuration;
+namespace MyApi.Host.Controllers.Configuration;
 
 public class ConfigurationController : VersionNeutralApiController
 {

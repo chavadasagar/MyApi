@@ -1,8 +1,8 @@
-﻿using HRM.API.Application.Catalog;
-using HRM.API.Application.Common;
-using HRM.API.Application.Identity.Roles;
+﻿using MyApi.Application.Catalog;
+using MyApi.Application.Common;
+using MyApi.Application.Identity.Roles;
 
-namespace HRM.API.Host.Controllers;
+namespace MyApi.Host.Controllers;
 
 public class DropdownController : VersionedApiController
 {

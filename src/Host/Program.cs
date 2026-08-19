@@ -1,9 +1,9 @@
-using FluentValidation.AspNetCore;
-using HRM.API.Application;
-using HRM.API.Host.Configurations;
-using HRM.API.Host.Controllers;
-using HRM.API.Infrastructure;
-using HRM.API.Infrastructure.Common;
+﻿using FluentValidation.AspNetCore;
+using MyApi.Application;
+using MyApi.Host.Configurations;
+using MyApi.Host.Controllers;
+using MyApi.Infrastructure;
+using MyApi.Infrastructure.Common;
 using Serilog;
 
 [assembly: ApiConventionType(typeof(FSHApiConventions))]

@@ -1,12 +1,12 @@
-using System.Net;
-using HRM.API.Application.Common.Exceptions;
-using HRM.API.Application.Common.Interfaces;
+﻿using System.Net;
+using MyApi.Application.Common.Exceptions;
+using MyApi.Application.Common.Interfaces;
 using Microsoft.AspNetCore.Http;
 using Microsoft.Extensions.Localization;
 using Serilog;
 using Serilog.Context;
 
-namespace HRM.API.Infrastructure.Middleware;
+namespace MyApi.Infrastructure.Middleware;
 
 internal class ExceptionMiddleware : IMiddleware
 {

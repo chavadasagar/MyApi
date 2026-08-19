@@ -1,7 +1,7 @@
 ﻿using Finbuckle.MultiTenant;
-using HRM.API.Application.Common.Caching;
+using MyApi.Application.Common.Caching;
 
-namespace HRM.API.Infrastructure.Caching;
+namespace MyApi.Infrastructure.Caching;
 
 public class CacheKeyService : ICacheKeyService
 {

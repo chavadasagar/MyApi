@@ -1,4 +1,4 @@
-namespace HRM.API.Application.Common.Mailing;
+﻿namespace MyApi.Application.Common.Mailing;
 
 public class MailRequest
 {

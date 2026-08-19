@@ -1,15 +1,15 @@
 ﻿using Finbuckle.MultiTenant;
 using Mapster;
-using HRM.API.Application.Common.Exceptions;
-using HRM.API.Application.Common.Persistence;
-using HRM.API.Application.Identity;
-using HRM.API.Application.Multitenancy;
-using HRM.API.Infrastructure.Persistence;
-using HRM.API.Infrastructure.Persistence.Initialization;
+using MyApi.Application.Common.Exceptions;
+using MyApi.Application.Common.Persistence;
+using MyApi.Application.Identity;
+using MyApi.Application.Multitenancy;
+using MyApi.Infrastructure.Persistence;
+using MyApi.Infrastructure.Persistence.Initialization;
 using Microsoft.Extensions.Localization;
 using Microsoft.Extensions.Options;
 
-namespace HRM.API.Infrastructure.Multitenancy;
+namespace MyApi.Infrastructure.Multitenancy;
 
 internal class TenantService : ITenantService
 {

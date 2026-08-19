@@ -1,14 +1,14 @@
-using HRM.API.Application.Common.Interfaces;
-using HRM.API.Infrastructure.Auth.AzureAd;
-using HRM.API.Infrastructure.Auth.Jwt;
-using HRM.API.Infrastructure.Auth.Permissions;
-using HRM.API.Infrastructure.Identity;
+﻿using MyApi.Application.Common.Interfaces;
+using MyApi.Infrastructure.Auth.AzureAd;
+using MyApi.Infrastructure.Auth.Jwt;
+using MyApi.Infrastructure.Auth.Permissions;
+using MyApi.Infrastructure.Identity;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 
-namespace HRM.API.Infrastructure.Auth;
+namespace MyApi.Infrastructure.Auth;
 
 internal static class Startup
 {

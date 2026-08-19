@@ -1,6 +1,6 @@
-using System.Net;
+﻿using System.Net;
 
-namespace HRM.API.Application.Identity;
+namespace MyApi.Application.Identity;
 
 public class InternalServerException : CustomException
 {

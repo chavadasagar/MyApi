@@ -1,4 +1,4 @@
-﻿namespace HRM.API.Application.Identity.Roles;
+﻿namespace MyApi.Application.Identity.Roles;
 public class RoleListFilter : PaginationFilter
 {
 }

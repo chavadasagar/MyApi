@@ -1,4 +1,4 @@
-﻿namespace HRM.API.Application.Catalog;
+﻿namespace MyApi.Application.Catalog;
 
 public class UpdateStatusCategoryRequest : IRequest<Guid>
 {

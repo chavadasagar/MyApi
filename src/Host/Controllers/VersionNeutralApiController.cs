@@ -1,4 +1,4 @@
-﻿namespace HRM.API.Host.Controllers;
+﻿namespace MyApi.Host.Controllers;
 
 [Route("api/[controller]")]
 [ApiVersionNeutral]

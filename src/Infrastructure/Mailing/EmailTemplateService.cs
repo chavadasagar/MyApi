@@ -1,8 +1,8 @@
-using System.Text;
-using HRM.API.Application.Common.Mailing;
+﻿using System.Text;
+using MyApi.Application.Common.Mailing;
 using RazorEngineCore;
 
-namespace HRM.API.Infrastructure.Mailing;
+namespace MyApi.Infrastructure.Mailing;
 
 public class EmailTemplateService : IEmailTemplateService
 {

@@ -1,16 +1,16 @@
-﻿using HRM.API.Application.Common.Exceptions;
-using HRM.API.Application.Common.Mailing;
-using HRM.API.Application.Identity;
-using HRM.API.Application.Identity.Users;
-using HRM.API.Domain.Common;
-using HRM.API.Domain.Identity;
-using HRM.API.Shared.Authorization;
+﻿using MyApi.Application.Common.Exceptions;
+using MyApi.Application.Common.Mailing;
+using MyApi.Application.Identity;
+using MyApi.Application.Identity.Users;
+using MyApi.Domain.Common;
+using MyApi.Domain.Identity;
+using MyApi.Shared.Authorization;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Identity.Web;
 using System.Security.Claims;
 
-namespace HRM.API.Infrastructure.Identity;
+namespace MyApi.Infrastructure.Identity;
 
 internal partial class UserService
 {

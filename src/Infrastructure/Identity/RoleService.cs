@@ -1,23 +1,23 @@
-using Finbuckle.MultiTenant;
-using HRM.API.Application.Common.Events;
-using HRM.API.Application.Common.Exceptions;
-using HRM.API.Application.Common.Interfaces;
-using HRM.API.Application.Identity;
-using HRM.API.Application.Identity.Roles;
-using HRM.API.Domain.Identity;
-using HRM.API.Infrastructure.Persistence.Context;
-using HRM.API.Shared.Authorization;
-using HRM.API.Shared.Multitenancy;
+﻿using Finbuckle.MultiTenant;
+using MyApi.Application.Common.Events;
+using MyApi.Application.Common.Exceptions;
+using MyApi.Application.Common.Interfaces;
+using MyApi.Application.Identity;
+using MyApi.Application.Identity.Roles;
+using MyApi.Domain.Identity;
+using MyApi.Infrastructure.Persistence.Context;
+using MyApi.Shared.Authorization;
+using MyApi.Shared.Multitenancy;
 using Mapster;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Localization;
-using HRM.API.Application.Common.Models;
-using HRM.API.Application.Common.Specification;
+using MyApi.Application.Common.Models;
+using MyApi.Application.Common.Specification;
 using Ardalis.Specification.EntityFrameworkCore;
-using HRM.API.Application.Common.Wrapper;
+using MyApi.Application.Common.Wrapper;
 
-namespace HRM.API.Infrastructure.Identity;
+namespace MyApi.Infrastructure.Identity;
 
 internal class RoleService : IRoleService
 {

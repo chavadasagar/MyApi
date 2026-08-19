@@ -1,7 +1,7 @@
-﻿using HRM.API.Application.Identity.Roles;
-using HRM.API.Application.Identity.Users;
+﻿using MyApi.Application.Identity.Roles;
+using MyApi.Application.Identity.Users;
 
-namespace HRM.API.Application.Dashboard;
+namespace MyApi.Application.Dashboard;
 
 public class GetStatsRequest : IRequest<StatsDto>
 {

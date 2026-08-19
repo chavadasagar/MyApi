@@ -1,4 +1,4 @@
-namespace HRM.API.Infrastructure.Auth.Jwt;
+﻿namespace MyApi.Infrastructure.Auth.Jwt;
 
 public class JwtSettings
 {

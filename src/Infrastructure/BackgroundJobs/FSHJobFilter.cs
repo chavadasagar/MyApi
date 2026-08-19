@@ -1,13 +1,13 @@
 ﻿using System.Security.Claims;
 using Finbuckle.MultiTenant;
-using HRM.API.Infrastructure.Common;
-using HRM.API.Shared.Multitenancy;
+using MyApi.Infrastructure.Common;
+using MyApi.Shared.Multitenancy;
 using Hangfire.Client;
 using Hangfire.Logging;
 using Microsoft.AspNetCore.Http;
 using Microsoft.Extensions.DependencyInjection;
 
-namespace HRM.API.Infrastructure.BackgroundJobs;
+namespace MyApi.Infrastructure.BackgroundJobs;
 
 public class FSHJobFilter : IClientFilter
 {

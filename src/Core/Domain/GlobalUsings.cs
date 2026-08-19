@@ -1,1 +1,1 @@
-﻿global using HRM.API.Domain.Common.Contracts;
+﻿global using MyApi.Domain.Common.Contracts;

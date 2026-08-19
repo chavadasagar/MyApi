@@ -1,12 +1,12 @@
 ﻿using Finbuckle.MultiTenant;
-using HRM.API.Infrastructure.Multitenancy;
-using HRM.API.Shared.Multitenancy;
+using MyApi.Infrastructure.Multitenancy;
+using MyApi.Shared.Multitenancy;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Options;
 
-namespace HRM.API.Infrastructure.Persistence.Initialization;
+namespace MyApi.Infrastructure.Persistence.Initialization;
 
 internal class DatabaseInitializer : IDatabaseInitializer
 {

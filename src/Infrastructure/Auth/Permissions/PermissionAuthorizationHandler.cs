@@ -1,8 +1,8 @@
-using System.Security.Claims;
-using HRM.API.Application.Identity.Users;
+﻿using System.Security.Claims;
+using MyApi.Application.Identity.Users;
 using Microsoft.AspNetCore.Authorization;
 
-namespace HRM.API.Infrastructure.Auth.Permissions;
+namespace MyApi.Infrastructure.Auth.Permissions;
 
 internal class PermissionAuthorizationHandler : AuthorizationHandler<PermissionRequirement>
 {

@@ -1,13 +1,13 @@
 ﻿using Finbuckle.MultiTenant;
-using HRM.API.Infrastructure.Auth;
-using HRM.API.Infrastructure.Common;
-using HRM.API.Infrastructure.Multitenancy;
-using HRM.API.Shared.Multitenancy;
+using MyApi.Infrastructure.Auth;
+using MyApi.Infrastructure.Common;
+using MyApi.Infrastructure.Multitenancy;
+using MyApi.Shared.Multitenancy;
 using Hangfire;
 using Hangfire.Server;
 using Microsoft.Extensions.DependencyInjection;
 
-namespace HRM.API.Infrastructure.BackgroundJobs;
+namespace MyApi.Infrastructure.BackgroundJobs;
 
 public class FSHJobActivator : JobActivator
 {

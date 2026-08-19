@@ -1,4 +1,4 @@
-﻿namespace HRM.API.Infrastructure.Middleware;
+﻿namespace MyApi.Infrastructure.Middleware;
 
 public class ErrorResult
 {

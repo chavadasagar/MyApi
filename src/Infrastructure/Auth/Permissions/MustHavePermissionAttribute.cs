@@ -1,7 +1,7 @@
-using HRM.API.Shared.Authorization;
+﻿using MyApi.Shared.Authorization;
 using Microsoft.AspNetCore.Authorization;
 
-namespace HRM.API.Infrastructure.Auth.Permissions;
+namespace MyApi.Infrastructure.Auth.Permissions;
 
 public class MustHavePermissionAttribute : AuthorizeAttribute
 {

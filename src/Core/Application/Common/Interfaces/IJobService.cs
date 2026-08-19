@@ -1,6 +1,6 @@
-using System.Linq.Expressions;
+﻿using System.Linq.Expressions;
 
-namespace HRM.API.Application.Common.Interfaces;
+namespace MyApi.Application.Common.Interfaces;
 
 public interface IJobService : ITransientService
 {

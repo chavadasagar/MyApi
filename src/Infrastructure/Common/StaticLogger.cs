@@ -1,6 +1,6 @@
-using Serilog;
+﻿using Serilog;
 
-namespace HRM.API.Infrastructure.Common;
+namespace MyApi.Infrastructure.Common;
 
 public static class StaticLogger
 {

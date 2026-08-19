@@ -1,4 +1,4 @@
-namespace HRM.API.Domain.Catalog;
+﻿namespace MyApi.Domain.Catalog;
 
 public class Brand : AuditableEntity, IAggregateRoot
 {

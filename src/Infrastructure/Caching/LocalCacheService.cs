@@ -1,8 +1,8 @@
-using HRM.API.Application.Common.Caching;
+﻿using MyApi.Application.Common.Caching;
 using Microsoft.Extensions.Caching.Memory;
 using Microsoft.Extensions.Logging;
 
-namespace HRM.API.Infrastructure.Caching;
+namespace MyApi.Infrastructure.Caching;
 
 public class LocalCacheService : ICacheService
 {

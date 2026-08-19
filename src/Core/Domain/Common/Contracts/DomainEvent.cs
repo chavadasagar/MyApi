@@ -1,6 +1,6 @@
-using HRM.API.Shared.Events;
+﻿using MyApi.Shared.Events;
 
-namespace HRM.API.Domain.Common.Contracts;
+namespace MyApi.Domain.Common.Contracts;
 
 public abstract class DomainEvent : IEvent
 {

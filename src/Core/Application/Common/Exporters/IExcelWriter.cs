@@ -1,4 +1,4 @@
-﻿namespace HRM.API.Application.Common.Exporters;
+﻿namespace MyApi.Application.Common.Exporters;
 
 public interface IExcelWriter : ITransientService
 {

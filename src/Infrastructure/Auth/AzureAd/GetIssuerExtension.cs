@@ -1,4 +1,4 @@
-using HRM.API.Infrastructure.Auth.AzureAd;
+﻿using MyApi.Infrastructure.Auth.AzureAd;
 
 namespace System.Security.Claims;
 

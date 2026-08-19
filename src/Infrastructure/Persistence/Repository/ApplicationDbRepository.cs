@@ -1,11 +1,11 @@
 ﻿using Ardalis.Specification;
 using Ardalis.Specification.EntityFrameworkCore;
-using HRM.API.Application.Common.Persistence;
-using HRM.API.Domain.Common.Contracts;
-using HRM.API.Infrastructure.Persistence.Context;
+using MyApi.Application.Common.Persistence;
+using MyApi.Domain.Common.Contracts;
+using MyApi.Infrastructure.Persistence.Context;
 using Mapster;
 
-namespace HRM.API.Infrastructure.Persistence.Repository;
+namespace MyApi.Infrastructure.Persistence.Repository;
 
 // Inherited from Ardalis.Specification's RepositoryBase<T>
 public class ApplicationDbRepository<T> : RepositoryBase<T>, IReadRepository<T>, IRepository<T>

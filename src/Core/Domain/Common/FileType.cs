@@ -1,6 +1,6 @@
-using System.ComponentModel;
+﻿using System.ComponentModel;
 
-namespace HRM.API.Domain.Common;
+namespace MyApi.Domain.Common;
 
 public enum FileType
 {

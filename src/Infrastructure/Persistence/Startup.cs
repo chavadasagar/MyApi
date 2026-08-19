@@ -1,17 +1,17 @@
-using HRM.API.Application.Common.Persistence;
-using HRM.API.Domain.Common.Contracts;
-using HRM.API.Infrastructure.Common;
-using HRM.API.Infrastructure.Persistence.ConnectionString;
-using HRM.API.Infrastructure.Persistence.Context;
-using HRM.API.Infrastructure.Persistence.Initialization;
-using HRM.API.Infrastructure.Persistence.Repository;
+﻿using MyApi.Application.Common.Persistence;
+using MyApi.Domain.Common.Contracts;
+using MyApi.Infrastructure.Common;
+using MyApi.Infrastructure.Persistence.ConnectionString;
+using MyApi.Infrastructure.Persistence.Context;
+using MyApi.Infrastructure.Persistence.Initialization;
+using MyApi.Infrastructure.Persistence.Repository;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Pomelo.EntityFrameworkCore.MySql.Infrastructure;
 using Serilog;
 
-namespace HRM.API.Infrastructure.Persistence;
+namespace MyApi.Infrastructure.Persistence;
 
 internal static class Startup
 {

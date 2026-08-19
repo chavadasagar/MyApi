@@ -1,4 +1,4 @@
-namespace HRM.API.Infrastructure.Persistence.Initialization;
+﻿namespace MyApi.Infrastructure.Persistence.Initialization;
 
 public interface ICustomSeeder
 {

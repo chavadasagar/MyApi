@@ -1,9 +1,9 @@
 ﻿using System.ComponentModel;
 using System.Data;
 using ClosedXML.Excel;
-using HRM.API.Application.Common.Exporters;
+using MyApi.Application.Common.Exporters;
 
-namespace HRM.API.Infrastructure.Common.Export;
+namespace MyApi.Infrastructure.Common.Export;
 
 public class ExcelWriter : IExcelWriter
 {

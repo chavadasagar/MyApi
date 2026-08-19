@@ -1,11 +1,11 @@
 ﻿using Finbuckle.MultiTenant.EntityFrameworkCore;
-using HRM.API.Domain.Catalog;
-using HRM.API.Domain.Configuration;
-using HRM.API.Domain.Identity;
+using MyApi.Domain.Catalog;
+using MyApi.Domain.Configuration;
+using MyApi.Domain.Identity;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
 
-namespace HRM.API.Infrastructure.Persistence.Configuration;
+namespace MyApi.Infrastructure.Persistence.Configuration;
 
 public class BrandConfig : IEntityTypeConfiguration<Brand>
 {

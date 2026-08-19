@@ -1,20 +1,20 @@
-using System.Reflection;
-using HRM.API.Infrastructure.Auth;
-using HRM.API.Infrastructure.BackgroundJobs;
-using HRM.API.Infrastructure.Caching;
-using HRM.API.Infrastructure.Common;
-using HRM.API.Infrastructure.Cors;
-using HRM.API.Infrastructure.FileStorage;
-using HRM.API.Infrastructure.Localization;
-using HRM.API.Infrastructure.Mailing;
-using HRM.API.Infrastructure.Mapping;
-using HRM.API.Infrastructure.Middleware;
-using HRM.API.Infrastructure.Multitenancy;
-using HRM.API.Infrastructure.Notifications;
-using HRM.API.Infrastructure.OpenApi;
-using HRM.API.Infrastructure.Persistence;
-using HRM.API.Infrastructure.Persistence.Initialization;
-using HRM.API.Infrastructure.SecurityHeaders;
+﻿using System.Reflection;
+using MyApi.Infrastructure.Auth;
+using MyApi.Infrastructure.BackgroundJobs;
+using MyApi.Infrastructure.Caching;
+using MyApi.Infrastructure.Common;
+using MyApi.Infrastructure.Cors;
+using MyApi.Infrastructure.FileStorage;
+using MyApi.Infrastructure.Localization;
+using MyApi.Infrastructure.Mailing;
+using MyApi.Infrastructure.Mapping;
+using MyApi.Infrastructure.Middleware;
+using MyApi.Infrastructure.Multitenancy;
+using MyApi.Infrastructure.Notifications;
+using MyApi.Infrastructure.OpenApi;
+using MyApi.Infrastructure.Persistence;
+using MyApi.Infrastructure.Persistence.Initialization;
+using MyApi.Infrastructure.SecurityHeaders;
 using MediatR;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.AspNetCore.Mvc;
@@ -22,7 +22,7 @@ using Microsoft.AspNetCore.Routing;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 
-namespace HRM.API.Infrastructure;
+namespace MyApi.Infrastructure;
 
 public static class Startup
 {

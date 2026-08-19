@@ -1,18 +1,18 @@
-﻿using HRM.API.Domain.Catalog;
-using HRM.API.Domain.Configuration;
-using HRM.API.Domain.Identity;
-using HRM.API.Infrastructure.Identity;
-using HRM.API.Infrastructure.Multitenancy;
-using HRM.API.Infrastructure.Persistence.Context;
-using HRM.API.Shared;
-using HRM.API.Shared.Authorization;
-using HRM.API.Shared.Catalog;
-using HRM.API.Shared.Multitenancy;
+﻿using MyApi.Domain.Catalog;
+using MyApi.Domain.Configuration;
+using MyApi.Domain.Identity;
+using MyApi.Infrastructure.Identity;
+using MyApi.Infrastructure.Multitenancy;
+using MyApi.Infrastructure.Persistence.Context;
+using MyApi.Shared;
+using MyApi.Shared.Authorization;
+using MyApi.Shared.Catalog;
+using MyApi.Shared.Multitenancy;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Logging;
 
-namespace HRM.API.Infrastructure.Persistence.Initialization;
+namespace MyApi.Infrastructure.Persistence.Initialization;
 
 internal class ApplicationDbSeeder
 {

@@ -1,6 +1,6 @@
-﻿using HRM.API.Infrastructure.Multitenancy;
+﻿using MyApi.Infrastructure.Multitenancy;
 
-namespace HRM.API.Infrastructure.Persistence.Initialization;
+namespace MyApi.Infrastructure.Persistence.Initialization;
 
 internal interface IDatabaseInitializer
 {

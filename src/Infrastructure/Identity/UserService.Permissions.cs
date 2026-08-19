@@ -1,9 +1,9 @@
-﻿using HRM.API.Application.Common.Caching;
-using HRM.API.Application.Common.Exceptions;
-using HRM.API.Shared.Authorization;
+﻿using MyApi.Application.Common.Caching;
+using MyApi.Application.Common.Exceptions;
+using MyApi.Shared.Authorization;
 using Microsoft.EntityFrameworkCore;
 
-namespace HRM.API.Infrastructure.Identity;
+namespace MyApi.Infrastructure.Identity;
 
 internal partial class UserService
 {

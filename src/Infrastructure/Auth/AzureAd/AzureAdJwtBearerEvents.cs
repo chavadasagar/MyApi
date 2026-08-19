@@ -1,10 +1,10 @@
 ﻿using System.Security.Claims;
 using Finbuckle.MultiTenant;
-using HRM.API.Application.Common.Exceptions;
-using HRM.API.Application.Identity.Users;
-using HRM.API.Infrastructure.Multitenancy;
-using HRM.API.Shared.Authorization;
-using HRM.API.Shared.Multitenancy;
+using MyApi.Application.Common.Exceptions;
+using MyApi.Application.Identity.Users;
+using MyApi.Infrastructure.Multitenancy;
+using MyApi.Shared.Authorization;
+using MyApi.Shared.Multitenancy;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
@@ -12,7 +12,7 @@ using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Identity.Web;
 using Serilog;
 
-namespace HRM.API.Infrastructure.Auth.AzureAd;
+namespace MyApi.Infrastructure.Auth.AzureAd;
 
 internal class AzureAdJwtBearerEvents : JwtBearerEvents
 {

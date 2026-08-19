@@ -1,4 +1,4 @@
-﻿namespace HRM.API.Application.Common;
+﻿namespace MyApi.Application.Common;
 public class GetStatesRequest : IRequest<List<StateDto>>
 {
     public Guid Id { get; set; }

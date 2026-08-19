@@ -1,6 +1,6 @@
-using MediatR;
+﻿using MediatR;
 
-namespace HRM.API.Host.Controllers;
+namespace MyApi.Host.Controllers;
 
 [ApiController]
 public class BaseApiController : ControllerBase

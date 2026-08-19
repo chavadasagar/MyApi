@@ -1,4 +1,4 @@
-namespace HRM.API.Application.Common.Validation;
+﻿namespace MyApi.Application.Common.Validation;
 
 public class CustomValidator<T> : AbstractValidator<T>
 {

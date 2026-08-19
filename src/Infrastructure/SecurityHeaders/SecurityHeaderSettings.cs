@@ -1,4 +1,4 @@
-namespace HRM.API.Infrastructure.SecurityHeaders;
+﻿namespace MyApi.Infrastructure.SecurityHeaders;
 
 public class SecurityHeaderSettings
 {

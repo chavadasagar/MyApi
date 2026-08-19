@@ -1,6 +1,6 @@
-using HRM.API.Domain.Common.Contracts;
+﻿using MyApi.Domain.Common.Contracts;
 
-namespace HRM.API.Infrastructure.Auditing;
+namespace MyApi.Infrastructure.Auditing;
 
 public class Trail : BaseEntity
 {

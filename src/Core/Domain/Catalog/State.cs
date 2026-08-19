@@ -1,4 +1,4 @@
-﻿namespace HRM.API.Domain.Catalog;
+﻿namespace MyApi.Domain.Catalog;
 public class State : BaseEntity, IAggregateRoot
 {
     public Guid CountryId { get; set; }

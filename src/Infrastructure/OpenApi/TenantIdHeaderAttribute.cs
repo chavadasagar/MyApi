@@ -1,6 +1,6 @@
-﻿using HRM.API.Shared.Multitenancy;
+﻿using MyApi.Shared.Multitenancy;
 
-namespace HRM.API.Infrastructure.OpenApi;
+namespace MyApi.Infrastructure.OpenApi;
 
 public class TenantIdHeaderAttribute : SwaggerHeaderAttribute
 {

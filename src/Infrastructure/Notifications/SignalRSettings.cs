@@ -1,4 +1,4 @@
-﻿namespace HRM.API.Infrastructure.Notifications;
+﻿namespace MyApi.Infrastructure.Notifications;
 
 public class SignalRSettings
 {

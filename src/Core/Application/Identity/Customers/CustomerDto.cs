@@ -1,4 +1,4 @@
-namespace HRM.API.Application.Identity.Customers;
+﻿namespace MyApi.Application.Identity.Customers;
 
 public class CustomerDto : IDto
 {
